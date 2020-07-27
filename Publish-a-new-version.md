@@ -1,5 +1,3 @@
-# Publish new version
-
 ## Node SDK (NPM)
 
 1. `npm login` (southbanksoftwareadmin)
